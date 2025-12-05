@@ -1,0 +1,158 @@
+$date
+	Wed Dec 03 15:21:42 2025
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1ps
+$end
+$scope module tb_Hemodynamic $end
+$var wire 4 ! current_state [3:0] $end
+$var reg 1 " HR_rendah $end
+$var reg 1 # HR_tinggi $end
+$var reg 1 $ Laktat_tinggi $end
+$var reg 1 % RR_abnormal $end
+$var reg 1 & SBP_rendah $end
+$var reg 1 ' SBP_tinggi $end
+$var reg 1 ( SpO2_rendah $end
+$var reg 1 ) Suhu_rendah $end
+$var reg 1 * Suhu_tinggi $end
+$var reg 1 + clk $end
+$var reg 1 , rst $end
+$scope module uut $end
+$var wire 1 " HR_rendah $end
+$var wire 1 # HR_tinggi $end
+$var wire 1 $ Laktat_tinggi $end
+$var wire 1 % RR_abnormal $end
+$var wire 1 & SBP_rendah $end
+$var wire 1 ' SBP_tinggi $end
+$var wire 1 ( SpO2_rendah $end
+$var wire 1 ) Suhu_rendah $end
+$var wire 1 * Suhu_tinggi $end
+$var wire 1 + clk $end
+$var wire 1 , rst $end
+$var parameter 32 - BRADIKARDIA $end
+$var parameter 32 . DISTRES_PERN $end
+$var parameter 32 / HIPERLAKTATEMIA $end
+$var parameter 32 0 HIPERTENSI $end
+$var parameter 32 1 HIPERTERMIA $end
+$var parameter 32 2 HIPOKSIA $end
+$var parameter 32 3 HIPOTENSI $end
+$var parameter 32 4 HIPOTERMIA $end
+$var parameter 32 5 KRISIS_HIPER $end
+$var parameter 32 6 NORMAL $end
+$var parameter 32 7 TAKIKARDIA $end
+$var reg 4 8 current_state [3:0] $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+b10 7
+b0 6
+b101 5
+b1010 4
+b11 3
+b110 2
+b1001 1
+b100 0
+b1000 /
+b111 .
+b1 -
+$end
+#0
+$dumpvars
+b0 8
+1,
+0+
+0*
+0)
+0(
+0'
+0&
+0%
+0$
+0#
+0"
+b0 !
+$end
+#5000
+1+
+#10000
+0+
+0,
+#15000
+1+
+#20000
+0+
+#25000
+1+
+#30000
+0+
+#35000
+1+
+#40000
+0+
+#45000
+1+
+#50000
+0+
+1(
+#55000
+b110 !
+b110 8
+1+
+#60000
+0+
+#65000
+1+
+#70000
+0+
+#75000
+1+
+#80000
+0+
+#85000
+1+
+#90000
+0+
+#95000
+1+
+#100000
+0+
+#105000
+1+
+#110000
+0+
+0(
+#115000
+b0 !
+b0 8
+1+
+#120000
+0+
+#125000
+1+
+#130000
+0+
+#135000
+1+
+#140000
+0+
+#145000
+1+
+#150000
+0+
+#155000
+1+
+#160000
+0+
+#165000
+1+
+#170000
+0+
+#175000
+1+
+#180000
+0+
